@@ -35,5 +35,3 @@ Git     ███░░░░░░░
 
 ---
 
-⭐ If you find something interesting here, feel free to explore my repositories!
-
