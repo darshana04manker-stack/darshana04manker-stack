@@ -1,16 +1,39 @@
-## Hi there 👋
+# Hey! I'm Darshana 👋
 
-<!--
-**darshana04manker-stack/darshana04manker-stack** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 **BCA + MCA Integrated | DAVV IIPS, Indore**
+📍 Indore, India | 🗓️ 2026–2031
 
-Here are some ideas to get you started:
+I'm a computer science student currently exploring the world of programming, databases, and software development.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 💻 What I'm Learning
+
+* **C** — currently building my fundamentals
+* **Python** — comfortable with the basics
+* **SQL** — developing a stronger understanding of databases
+* **Git & GitHub** — learning version control and how to collaborate & build in public
+
+### 🌱 Currently
+
+I'm focused on strengthening my programming fundamentals, experimenting with small projects, and learning something new every day.
+
+### 🚀 What's Next?
+
+`Learn → Practice → Build → Fail → Debug → Repeat`
+
+My long-term goal is to become a strong developer by continuously improving my technical skills and turning ideas into useful projects.
+
+### ⚡ Tech Stack
+
+```text
+C       ███░░░░░░░
+Python  ████░░░░░░
+SQL     █████░░░░░
+Git     ███░░░░░░░
+```
+
+> *Still learning. Still building. Still figuring things out.* 🚀
+
+---
+
+⭐ If you find something interesting here, feel free to explore my repositories!
+
